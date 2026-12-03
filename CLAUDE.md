@@ -81,5 +81,5 @@ Follow this section only when `git remote get-url origin` is `elig1212/penn-lond
 
 - **Start of every session:** run `git fetch`, then `git pull --ff-only`, and tell the user in one line if anything new came in.
 - **End of a session that changed the agent itself** (skills, instructions, web files): commit and push to the current branch.
-- `me/` and `planner-data/` personal data stay on this Mac and must never be committed or pushed. Check `git status` before each commit.
+- Personal data in `me/` stays on this Mac and must never be committed or pushed. Check `git status` before each commit.
 - **Never** discard, reset, force-push or overwrite work to get in sync. If the pull can't go through cleanly, stop and explain the choice to the user.
