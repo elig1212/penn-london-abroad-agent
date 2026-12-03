@@ -74,3 +74,12 @@ Schemas are documented in `templates/me/README.md`. After changing any of them, 
 ## Skills (read the matching one before acting)
 onboarding · import-planner · course-planner · xcat-research · gen-ed-finder · penn-abroad-portal · inbox-scan · documents · budget · calendar-sync ·
 housing-and-london · trip-planner · health-and-insurance · during-program · return-and-reconcile · dashboard · update-agent
+
+## Syncing with GitHub (maintainer's copy only)
+
+Follow this section only when `git remote get-url origin` is `elig1212/penn-london-abroad-agent` and the user is its maintainer; otherwise skip it. This repo is **public**: anything pushed is visible to everyone. The user is new to git, so explain any git step in plain language.
+
+- **Start of every session:** run `git fetch`, then `git pull --ff-only`, and tell the user in one line if anything new came in.
+- **End of a session that changed the agent itself** (skills, instructions, web files): commit and push to the current branch.
+- `me/` and `planner-data/` personal data stay on this Mac and must never be committed or pushed. Check `git status` before each commit.
+- **Never** discard, reset, force-push or overwrite work to get in sync. If the pull can't go through cleanly, stop and explain the choice to the user.
